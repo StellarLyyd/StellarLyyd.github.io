@@ -7,10 +7,11 @@
 
     <title>Stella's Universe</title>
     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono&display=swap" rel="stylesheet">
 </head>
 
 <body>
-
+    <div id="starfield" aria-hidden="true"></div>
     <nav>
         <a href="#home">Stella's Universe</a>
 
@@ -26,10 +27,11 @@
 
         <p>Exploring my universe, one planet at a time...</p>
 
-        <a href="#universe">Begin Exploration</a>
+        <a href="#universe" id="start-exploration">Start Exploration</a>
     </header>
 
-    <!-- Interactive planetary system -->
+    <main id="exploration" hidden>
+        <!-- Interactive planetary system -->
     <section id="universe">
         <h2>Explore My Universe</h2>
 
@@ -77,8 +79,11 @@
     <footer>
         <p>© 2026 Stella</p>
     </footer>
+    </main>
+
 
     <script src="script.js"></script>
+    <script type="module" src="universe.js"></script>
 
 </body>
 </html>
