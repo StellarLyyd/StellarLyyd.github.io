@@ -1,6 +1,7 @@
 const startButton = document.getElementById("start-exploration");
 const home = document.getElementById("home");
 const exploration = document.getElementById("exploration");
+const backButton = document.getElementById("back-button");
 
 startButton.addEventListener("click", function(event) {
     event.preventDefault();

@@ -24,18 +24,38 @@
 
     <header id="home">
         <h1>Stella's Universe</h1>
-
-        <p>Exploring my universe, one planet at a time...</p>
-
-        <a href="#universe" id="start-exploration">Start Exploration</a>
+        <p><br></p>
+        <p>I'm Stella, an Electrical and Computer Engineering student at Cornell University. </p>
+        <p>I enjoy building things from scratch, exploring unfamiliar and fun ideas, 
+            and learning simply for the joy of understanding.</p>
+        <p><br></p>
+        <h4>Visit the planets and explore my work!</h4>
+        <a href="#universe" class="button" id="start-exploration">Start Exploration</a>
     </header>
 
     <main id="exploration" hidden>
         <!-- Interactive planetary system -->
     <section id="universe">
         <h2>Explore My Universe</h2>
+        <h3>Click on the planets or use the navigation panel!</h3>
 
-        <canvas id="universe-canvas"></canvas>
+        <div class="universe-container">
+            <canvas id="universe-canvas"></canvas>
+
+            <div id="navigation-panel">
+                <button id="navigation-toggle" class="button">
+                    Navigation
+                </button>
+
+                <div id="destination-list">
+                </div>
+            </div>
+            <div class="universe-controls">
+            <button id="back-button" class="button" hidden>
+                ← Return to Universe
+            </button>
+        </div>
+        </div>
     </section>
 
     <!-- Accessible project list -->

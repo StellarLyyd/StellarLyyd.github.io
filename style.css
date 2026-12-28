@@ -52,11 +52,7 @@ header {
     align-items: center;
     text-align: center;
 
-    background: radial-gradient(
-        ellipse at center,
-        #192f50 0%,
-        #080f20 70%
-    );
+    background: transparent;
 }
 
 header h1 {
@@ -69,8 +65,20 @@ header h1 {
 header p {
     color: #9fb4d1;
     font-size: 1.2rem;
+    max-width: 780px;
+    padding: 0 20px;
+    line-height: 1.8;
+    margin: 4px 0;
 }
-
+header h4 {
+    color: #96b7b7;
+    font-size: 1.4rem;
+    max-width: 780px;
+    padding: 0 20px;
+    line-height: 1.8;
+    margin: 4px 0;
+    font-family: 'Orbitron', sans-serif;
+}
 header a {
     margin-top: 24px;
     padding: 12px 28px;
@@ -160,4 +168,49 @@ footer {
         animation: none;
         opacity: 0.6;
     }
+}
+
+.button {
+    margin-top: 24px;
+    padding: 12px 28px;
+    border: 1px solid #799cc8;
+    border-radius: 30px;
+    color: #dbeafe;
+    text-decoration: none;
+    transition: 0.3s;
+    background-color: transparent;
+    font: inherit;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: #799cc8;
+    color: #080f20;
+}
+.universe-controls {
+    display: flex;
+    justify-content: center;
+}
+.universe-container {
+    position:relative;
+}
+#navigation-panel {
+    position: absolute;
+    left: 20px;
+    top: 20%;
+}
+#destination-list{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#destination-list .button {
+    margin-top: 10px;
+    width: 100%;
+}
+
+#destination-list[hidden],
+#navigation-panel[hidden] {
+    display: none;
 }
